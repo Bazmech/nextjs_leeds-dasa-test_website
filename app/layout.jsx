@@ -1,6 +1,5 @@
 import './globals.css';
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
+import HoldingPage from '@/components/HoldingPage';
 import { Analytics } from "@vercel/analytics/next"
 
 export const metadata = {
@@ -24,6 +23,24 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <body className="min-h-screen">
+        <HoldingPage />
+        <Analytics />
+      </body>
+    </html>
+  );
+}
+
+// Original layout code preserved below for reference
+/*
+import './globals.css';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import { Analytics } from "@vercel/analytics/next"
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
       <body className="min-h-screen flex flex-col">
         <Header />
         <main className="flex-grow">
@@ -35,4 +52,5 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+*/
 
